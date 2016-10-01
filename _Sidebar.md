@@ -1,5 +1,5 @@
-- [Memo]()  
+- Memo  
   - [Recruitment](https://github.com/cp4/AVoyage2HTML5/wiki/Begining)  
-  - [Status]()
-- [Progress]()
+  - [Status](https://github.com/cp4/AVoyage2HTML5/wiki/Memo)
+- Progress
   - [tasks](https://github.com/cp4/AVoyage2HTML5/wiki/InProgress)
