@@ -1,5 +1,7 @@
 - Memo  
   - [Recruitment](https://github.com/cp4/AVoyage2HTML5/wiki/Begining)  
-  - [Status](https://github.com/cp4/AVoyage2HTML5/wiki/Memo)
+  - [Status](https://github.com/cp4/AVoyage2HTML5/wiki/Memo)  
+- Rules
+  - [Rule_V1.0](https://github.com/cp4/AVoyage2HTML5/wiki/Rules_V1.0)
 - Progress
   - [tasks](https://github.com/cp4/AVoyage2HTML5/wiki/InProgress)
