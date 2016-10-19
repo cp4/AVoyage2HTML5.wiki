@@ -1,0 +1,32 @@
+# 成员选择与推荐
+
+### 零丁
+书：《flask web开发》
+* 网站：[flask官网](http://flask.pocoo.org/)
+* 网站：[前端学习网站](http://www.w3school.com.cn/)
+
+### ca  
+1. [百度前端学院](http://ife.baidu.com/task/all)  
+2. [MOOC基础入门](http://www.imooc.com/learn/9)
+
+### 赵传阳
+w3c
+
+### 蔡美娟  
+html就w3c，之前也是拿它来当字典的。css选择《CSS禅意花园》。js中，前端说JQuery比js简单一些，可以看《Web开发典藏大系：jQuery网页开发实例精解》，js就《JavaScript DOM编程艺术 第2版》。这几个都是我有电子版的。h5和css3我不确定难度，他推荐《HTML5与CSS3权威指南》
+
+
+### 四无鸡蛋  
+我选择了 [FreeCodeCamp](https://www.freecodecamp.com/ ，李笑来组织的一个[全栈工程师课程](http://fullstack.xinshengdaxue.com/)，和几本书:  
+JavaScript 高级程序设计，图解HTTP，Head First HTML&CSS, JavaScript DOM 编程艺术  
+
+### 阿勺 
+w3c  
+
+### 许豆浆  
+一、FCC
+二、Head First HTML与CSS、XHTML（中文版）
+三、mdn  
+
+### 立秋  
+网易云课堂的课程《零基础学习HTML5-html+css基础》以及《HTML5+CSS3项目实战：幽灵按钮》
