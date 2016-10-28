@@ -30,3 +30,16 @@ w3c
 
 ### 立秋  
 网易云课堂的课程《零基础学习HTML5-html+css基础》以及《HTML5+CSS3项目实战：幽灵按钮》
+
+# 发现
+
+### CSS 布局
+
+http://zh.learnlayout.com/
+>读完这个简短的教程，CSS设计的布局思路应该清晰了
+
+### section  
+
+http://html5doctor.com/outlines/
+> section 不能完全取代 div，它在语义上是为了确立文档的纲目，原则上，每个section下面都应该有一个heading，纲目的嵌套结构高于heading 的级别(比如，内层section的h1会比外层section 的h2还要低)，sectioning root的概念也值得关注。
+
