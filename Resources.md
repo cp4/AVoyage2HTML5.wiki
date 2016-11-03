@@ -43,3 +43,14 @@ http://zh.learnlayout.com/
 http://html5doctor.com/outlines/
 > section 不能完全取代 div，它在语义上是为了确立文档的纲目，原则上，每个section下面都应该有一个heading，纲目的嵌套结构高于heading 的级别(比如，内层section的h1会比外层section 的h2还要低)，sectioning root的概念也值得关注。
 
+### section vs article  
+
+二者怎么区别使用？用的时候谁嵌套谁？  
+原来发懵的不只是我，有人探讨了这个问题：二者可以互相嵌套：  
+http://www.brucelawson.co.uk/2010/html5-articles-and-sections-whats-the-difference/  
+section 是更加通用的，所以，在 article 更适用时，优选 article  
+http://html5doctor.com/the-section-element/  
+上面这篇文章同时总结了使用 section 的几条判断原则： 
+- Don’t use it just as hook for styling or scripting; that’s a div  
+- Don’t use it if article, aside or nav is more appropriate
+- Don’t use it unless there is naturally a heading at the start of the section
