@@ -54,3 +54,6 @@ http://html5doctor.com/the-section-element/
 - Don’t use it just as hook for styling or scripting; that’s a div  
 - Don’t use it if article, aside or nav is more appropriate
 - Don’t use it unless there is naturally a heading at the start of the section
+
+这篇文章指出 div, section, article 语义逐渐增强，也有道理
+http://weibo.com/ttarticle/p/show?id=2309403963448844281994
