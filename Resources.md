@@ -56,4 +56,9 @@ http://html5doctor.com/the-section-element/
 - Don’t use it unless there is naturally a heading at the start of the section
 
 这篇文章指出 div, section, article 语义逐渐增强，也有道理
-http://weibo.com/ttarticle/p/show?id=2309403963448844281994
+http://weibo.com/ttarticle/p/show?id=2309403963448844281994   
+
+### CSS 特指度计算  
+
+https://css-tricks.com/specifics-on-css-specificity/  
+> 图示很赞
