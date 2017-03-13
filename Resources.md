@@ -62,3 +62,8 @@ http://weibo.com/ttarticle/p/show?id=2309403963448844281994
 
 https://css-tricks.com/specifics-on-css-specificity/  
 > 图示很赞
+
+# 建站必读
+
+### SEO
+https://www.google.com/webmasters/#?modal_active=none
